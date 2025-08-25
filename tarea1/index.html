@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuracion inicial del documento -->
+    <meta charset="UTF-8">
+    <title>Adoptar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Titulo de bienvenida inicial -->
+    <h1 id = "Bienvenido">Bienvenido y gracias por preferir adoptar.</h1>
+
+    <!-- Botones principales -->
+    <div id = "opciones">
+        <button id="boton1">Agregar aviso de adopción</button>
+        <button id="boton2">Listado de adopciones</button>
+        <button id="boton3">Estadisticas</button>
+    </div>
+    
+    <!-- Portada -->
+    <div> 
+    <table id = "tabla">
+        <tr>
+            <th>Fecha publicación</th>
+            <th>Comuna</th>
+            <th>Sector</th>
+            <th>Cantidad - Tipo - edad</th>
+            <th>Foto</th>
+        </tr>
+
+        <tr>
+            <td>12/08/2025 - 14:15 </td>
+            <td>Providencia</td>
+            <td>Centro</td>
+            <td>1 gato - 8 meses</td>
+            <td><img src="imagenes/g1.jpg" alt="gatito1" width="100" height="100"></td>
+        </tr>
+        
+        <tr>
+            <td>27/08/2025 - 19:50</td>
+            <td>Ñuñoa</td>
+            <td>Oriente</td>
+            <td>1 gato - 3 meses</td>
+            <td><img src="imagenes/g2.jpg" alt="gatito1" width="100" height="100"></td>
+        </tr>
+
+        <tr>
+            <td>08/08/2025 - 23:05</td>
+            <td>La Reina</td>
+            <td>Oriente</td>
+            <td>1 perro - 2 años</td>
+            <td><img src="imagenes/p1.jpg" alt="gatito1" width="100" height="100"></td>
+        </tr>
+
+        <tr>
+            <td>19/08/2025 - 16:40</td>
+            <td>Puente Alto</td>
+            <td>Sur</td>
+            <td>1 perro - 3 años</td>
+            <td><img src="imagenes/p2.jpg" alt="gatito1" width="100" height="100" ></td>
+        </tr>
+
+        <tr>
+            <td>03/08/2025 - 21:25</td>
+            <td>Las Condes</td>
+            <td>Norte</td>
+            <td>1 gato 1 año</td>
+            <td><img src="imagenes/g3.jpg" alt="gatito1" width="100" height="100"></td>
+        </tr>
+    </table>
+    <br>
+    </div> 
+    
+    <!-- Formulario -->
+    <div> <!-- Para agregar un aviso de adopción-->
+        <form action="form.html" method="get" target="_blank" id ="agregar_aviso_adopcion" >
+
+            <!-- Ubicacion -->
+            <H2>¿Donde?</H2>
+            <label for="region">Región</label>
+            <select name="region" id = "region" >
+                <option value="">Seleccione una region</option>
+                <option value="Tarapacá">Tarapacá</option>
+                <option value="Región de Antofagasta">Región de Antofagasta</option>
+                <option value="Región de Atacama">Región de Atacama</option>
+                <option value="Región de Coquimbo">Región de Coquimbo</option>
+                <option value="Región de Valparaíso">Región de Valparaíso</option>
+                <option value="Región del Libertador Bernardo Ohiggins">Región del Libertador Bernardo Ohiggins</option>
+                <option value="Región del Maule">Región del Maule</option>
+                <option value="Región del Biobío">Región del Biobío</option>
+                <option value="Región de La Araucanía">Región de La Araucanía</option>
+                <option value="Región de Los Lagos">Región de Los Lagos</option>
+                <option value="Región Aisén del General Carlos Ibáñez del Campo">Región Aisén del General Carlos Ibáñez del Campo</option>
+                <option value="Región de Magallanes y la Antártica Chilena">Región de Magallanes y la Antártica Chilena</option>
+                <option value="Región Metropolitana de Santiago">Región Metropolitana de Santiago</option>
+                <option value="Región de Los Ríos">Región de Los Ríos</option>
+                <option value="Región Arica y Parinacota">Región Arica y Parinacota</option>
+                <option value="Región del Ñuble">Región del Ñuble</option>
+            </select>  
+            
+            <br>
+
+            <label for="comuna">Comuna</label>
+            <select name="comuna" id="comuna" >
+                <option value="">Seleccione una comuna</option>
+            </select>
+
+            <br>
+
+            <label for="sector">Sector</label>
+            <input type="text" name="sector" id="sector" maxlength="100" placeholder="Sector">
+ 
+            <!-- Información de contacto -->
+            <H2>¿Contacto de esta publicación?</H2>
+            <label for="sector">Nombre</label>
+            <input type="text" name="nombre_contacto" id="nombre_contacto" maxlength="200"  minlength="3">
+
+            <br>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"  maxlength="100">
+
+            <br>
+
+            <label for="celular">Número de celular</label>
+            <input type="tel" id="celular" name="celular"  placeholder="+56912345678">
+
+            <br>
+
+            <label for="contactar_por">Contactar por</label>
+            <select id="contactar_por" name="contactar_por">
+                <option value="">Selecione una forma de contacto</option>
+                <option value="whatsapp">Whatsapp</option>
+                <option value="telegram">Telegram</option>
+                <option value="x">X</option>
+                <option value="instagram">Instagram</option>
+                <option value="tiktok">TikTok</option>
+                <option value="otra">Otra</option>
+            </select>
+
+            <!-- Información de la mascota -->
+            <h2>¿Qué mascota ofrece en adopción?</h2>
+            <label for="tipo">Tipo</label>
+            <select id="tipo" name="tipo" >
+                <option value="">Seleccione</option>
+                <option value="gato">Gato</option>
+                <option value="perro">Perro</option>
+            </select>
+            
+            <br>
+
+            <label for="cantidad">Cantidad</label>
+            <input type="number" id="cantidad" name="cantidad"  min="1">
+            
+            <br>
+            
+            <label for="edad">Edad*</label>
+            <input type="number" id="edad" name="edad"  min="1">
+
+            <br>
+
+            <label for="unidad">Unidad de medida</label>
+            <select id="unidad" name="unidad" >
+                <option value="">Seleccione</option>
+                <option value="meses">Meses</option>
+                <option value="años">Años</option>
+            </select>
+            
+            <br>
+            
+            <label for="fecha_disponible">Fecha disponible para entrega*</label>
+            <input type="datetime-local" id="fecha_disponible" name="fecha_disponible" >
+            
+            <br>
+
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" name="descripcion" cols="50" rows="10"></textarea>
+            
+            <br>
+            
+
+            <label for="fotos">Fotos (1-5)</label>
+            <input type="file" id="fotos" name="fotos" accept="image/*" >
+            <button type="button" id="agregarFoto">Agregar otra foto</button>
+            <div id="contenedorFotos"></div>
+
+            <br><br>
+
+            <!-- boton de envio-->
+            <button type="submit">Enviar aviso</button>
+
+        </form>
+    </div>    
+
+
+   
+    <!-- Lista de avisos de adopcion -->
+    <div> 
+    <table id="tabla2">
+        <tr>
+            <th>Fecha publicación</th>
+            <th>Fecha Entrega</th>
+            <th>Comuna</th>
+            <th>Sector</th>
+            <th>Cantidad - Tipo - Edad</th>
+            <th>Nombre - contacto</th>
+            <th>Foto</th>
+        </tr>
+
+        <tr>
+            <td>12/08/2025 - 14:15</td>
+            <td>15/08/2025</td>
+            <td>Providencia</td>
+            <td>Centro</td>
+            <td>1 gato - 8 meses</td>
+            <td>María Pérez - +56948231579</td>
+            <td>1</td>
+        </tr>
+        
+        <tr>
+            <td>27/08/2025 - 19:50</td>
+            <td>30/08/2025</td>
+            <td>Ñuñoa</td>
+            <td>Oriente</td>
+            <td>1 gato - 3 meses</td>
+            <td>Juan Soto - +56973502641</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>08/08/2025 - 23:05</td>
+            <td>10/08/2025</td>
+            <td>La Reina</td>
+            <td>Oriente</td>
+            <td>1 perro - 2 años</td>
+            <td>Catalina Rojas - +56921984736</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>19/08/2025 - 16:40</td>
+            <td>25/08/2025</td>
+            <td>Puente Alto</td>
+            <td>Sur</td>
+            <td>1 perro - 3 años</td>
+            <td>Fernando Castillo - +56965490213</td>
+            <td>1</td>
+        </tr>
+
+        <tr >
+            <td>03/08/2025 - 21:25</td>
+            <td>06/08/2025</td>
+            <td>Las Condes</td>
+            <td>Norte</td>
+            <td>1 gato - 1 año</td>
+            <td>Isabel Morales - +56987143025</td>
+            <td>1</td>
+        </tr>
+    </table>
+
+
+    <br>
+    </div>
+    <!-- Estadistica -->
+    <div id ="graficos">
+        <img src="imagenes/grafico3.jpeg" alt="img1" height="400" width="400">
+        <img src="imagenes/grafico2.jpeg" alt="img1" height="400" width="400">
+        <img src="imagenes/grafico1.jpeg" alt="img1" height="400" width="400">
+        
+    </div>
+
+
+    <div><h2 id="aviso">¡Apreta la imagen para achicar o agrandar!</h2></div>
+    <div><h2 id="info">-</h2></div>
+
+    <!-- Para el apartado de mas informacion con su medidas iniciales -->
+    <div id="imagenes_de_mas_info">
+        <img src="imagenes/g1_Vs2.jpg" alt="img1" height="320" width="240" id="g1">
+        <img src="imagenes/g2_vs2.jpg" alt="img1" height="320" width="240" id="g2">
+        <img src="imagenes/g3_vs3.jpg" alt="img1" height="320" width="240" id="g3">
+        <img src="imagenes/p1_Vs2.jpg" alt="img1" height="320" width="240" id="p1">
+        <img src="imagenes/p2_vs2.jpg" alt="img1" height="320" width="240" id="p2">      
+    </div>
+
+    <!-- botones de mas informacion  -->
+    <button id ="boton4">Volver al listado de adopciones</button>
+    <button id ="boton5">Volver al inicio</button>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
